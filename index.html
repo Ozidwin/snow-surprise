@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>Snow Surprise — 90-Second Daily Gauntlet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wrap">
+  <header id="hud" aria-label="Game status">
+    <div class="hud-item"><span class="hud-label">Time</span><span id="hud-time">90</span></div>
+    <div class="hud-item"><span class="hud-label">Score</span><span id="hud-score">0</span></div>
+    <div class="hud-item"><span class="hud-label">Combo</span><span id="hud-combo">x1</span></div>
+    <div class="hud-item"><span class="hud-label">Surprises</span><span id="hud-surprises">⛄ 0</span></div>
+    <div class="hud-item"><span class="hud-label">Hearts</span><span id="hud-hearts">♥♥♥</span></div>
+    <div class="hud-btns">
+      <button id="btn-pause" type="button" aria-label="Pause">⏸</button>
+      <button id="btn-mute" type="button" aria-label="Mute sound">🔊</button>
+    </div>
+  </header>
+
+  <div id="stage">
+    <canvas id="game" width="720" height="960" aria-label="Snow Surprise arena"></canvas>
+    <div id="banner" class="hidden" aria-hidden="true"></div>
+
+    <section id="overlay" aria-live="polite">
+      <h1 id="ov-title">❄️ Snow Surprise</h1>
+      <p id="ov-text"></p>
+      <div id="ov-board"></div>
+      <button id="btn-main" type="button">Start today's gauntlet</button>
+      <p id="ov-sub" class="sub"></p>
+    </section>
+  </div>
+
+  <footer id="foot">
+    <span id="foot-day"></span>
+    <span id="foot-streak"></span>
+    <span id="foot-best"></span>
+  </footer>
+  <p class="sr-only" id="live" aria-live="polite"></p>
+</main>
+<script src="logic.js"></script>
+<script src="sdk-adapter.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
